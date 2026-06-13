@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>SmartPick AI</title>
+</head>
+
+<body>
+
+<h1>🤖 SmartPick AI Working</h1>
+
+<form method="POST">
+
+<input 
+type="text" 
+name="interest"
+placeholder="Enter your interest">
+
+<button type="submit">
+Recommend
+</button>
+
+</form>
+
+
+{% for item,score in recommendations %}
+
+<h2>{{item}}</h2>
+
+<p>{{score}}</p>
+
+{% endfor %}
+
+
+</body>
+
+</html>
